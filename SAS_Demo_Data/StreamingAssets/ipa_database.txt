@@ -1,0 +1,54 @@
+# IPA Database for English Voice Scoring Game
+# Contains words organized by IPA (International Phonetic Alphabet) symbols
+# Format: IPA|word1,word2,word3,...
+# Lines starting with # are comments and will be ignored
+# Each IPA should have at least 30 words, total database should not exceed 2000 words
+# Note: Words are selected based on containing the IPA sound, not perfect phonetic accuracy
+
+# Vowels (20 symbols)
+iː|beat,beet,meet,meat,seat,heat,neat,feet,sheet,street,greet,complete,delete,compete,repeat,defeat,retreat,concrete,discrete,receipt,conceive,receive,deceive,perceive,achieve,believe,relieve,retrieve,reprieve,ceiling,field,yield,shield
+ɪ|bit,fit,hit,sit,kit,lit,pit,quit,wit,split,admit,commit,permit,submit,transmit,inherit,visit,exhibit,prohibit,digit,limit,profit,credit,edit,merit,spirit,explicit,implicit,window,minute,begin
+e|bet,get,let,met,net,pet,set,wet,yet,debt,threat,jet,vet,fret,bed,red,head,men,ten,pen,when,then,them,well,hell,cell,shell,smell,spell,tell
+æ|bat,cat,fat,hat,mat,pat,rat,sat,vat,that,chat,flat,brat,scat,slat,spat,splat,gnat,combat,format,automat,diplomat,acrobat,habitat,democrat,aristocrat,technocrat,autocrat,back,pack,track
+ɑː|bath,path,grass,class,glass,pass,mass,fast,last,past,cast,vast,blast,contrast,forecast,repast,outlast,overcast,recast,broadcast,telecast,newscast,everlast,calm,palm,father
+ɒ|bot,cot,dot,got,hot,jot,lot,not,pot,rot,sot,tot,plot,slot,spot,shot,trot,blot,clot,knot,swot,swat,what,stop,shop,drop
+ɔː|bought,caught,taught,thought,fought,sought,brought,wrought,distraught,overwrought,unwrought,forethought,afterthought,overthought,rethought,unthought,law,saw,draw,door,floor,more,before,store,score,core,shore,chore,explore,ignore
+ʊ|put,foot,good,wood,stood,hood,could,should,would,book,look,cook,took,hook,brook,crook,shook,stook,overlook,understood,misunderstood,withstood,push,pull,full
+uː|boot,root,shoot,toot,suit,fruit,brute,flute,route,acute,compute,dispute,refute,pollute,execute,prosecute,persecute,substitute,constitute,institute,prostitute,restitute,blue,true,glue
+ʌ|but,cut,shut,putt,hut,nut,rut,strut,glutton,mutton,button,function,junction,conjunction,adjunction,disjunction,injunction,subjunction,come,some,love
+ɜː|bird,word,heard,third,curd,herd,nerd,stirred,preferred,referred,transferred,deferred,inferred,conferred,work,world,worth,learn,earn,turn,burn,church,search,serve,term,verb,verse,worse,worst,first
+ə|about,above,again,ago,alone,along,among,around,away,across,another,accept,account,achieve,address,advance,advice,affect,allow,amount,appear,apply,approach,arrive,attack,attempt,attend,attract,avoid,aware
+eɪ|bait,date,fate,gate,hate,late,mate,rate,sate,state,create,debate,relate,translate,elaborate,deliberate,celebrate,commemorate,decorate,wait,rain,main
+aɪ|bite,site,rite,white,write,quite,spite,smite,invite,excite,incite,recite,polite,despite,respite,appetite,expedite,indite,time,line,find
+ɔɪ|boy,toy,joy,ploy,alloy,annoy,deploy,employ,enjoy,destroy,voice,choice,noise,point,join,coin,oil,soil,boil,spoil,toil,foil,coil,royal,loyal,employer,employee,enjoyment,annoyance,poison
+aʊ|bout,doubt,shout,spout,scout,stout,trout,about,throughout,without,house,mouse,cloud,out,our,how,now,cow,bow,town,down,brown,crown,found,round,sound,ground,pound,count,mount,amount
+əʊ|boat,coat,goat,moat,note,quote,rote,vote,wrote,devote,promote,remote,denote,connote,go,so,no,home,stone,phone,alone,known,shown,blown,grown,thrown,own,loan,moan,roam
+ɪə|beer,deer,peer,sheer,steer,tear,tier,weir,appear,clear,near,rear,sear,smear,spear,gear,hear,ear,here,career,idea
+eə|bear,pear,tear,wear,swear,care,dare,fare,rare,share,spare,stare,scare,snare,glare,flare,declare,prepare,compare,repair,air,hair,chair
+ʊə|tour,poor,moor,sure,cure,pure,lure,endure,ensure,insure,assure,secure,obscure,procure,curious,furious,serious,mature,manure,allure,demure,immature,premature
+
+# Consonants (24 symbols)
+p|pat,pet,pit,pot,put,pack,peak,pick,poke,puke,paper,pepper,people,apple,simple,example,ample,open,happen,stop
+b|bat,bet,bit,bot,but,back,beak,bike,book,bake,beer,bear,bar,bur,burr,barrier,barrel,barrow,able,table,double
+t|tap,top,tip,tup,tea,toe,tie,too,tub,tug,tag,tar,time,water,letter,table,talk,tall,team,teeth,tell,temperature,ten,term,test,than,thank,that,the,their
+d|dad,dead,did,dod,dud,day,die,doe,due,dog,dig,dug,dab,deb,dib,dob,dub,door,under,order
+k|cat,cut,kit,cot,coot,cake,coke,cook,cuck,cack,key,kind,king,keep,kept,kick,kill,kilometer,kitchen,knee,knew,knife,knock,know,known,back,black,check,clock,crack,drink
+g|gap,get,git,got,gut,game,goat,goose,gate,gear,go,big,leg,give,gave,gone,good,great,green,grew,ground,group,grow,guess,guide,gun,bag,egg,flag,frog,log
+f|fat,fit,fet,fot,fut,face,foe,fie,foo,fum,file,foil,fail,foal,off,life,leaf,fall,family,famous,far,farm,fast,father,favor,fear,feed,feel,feet,fell
+v|vat,vet,vit,vot,vut,vase,veil,veal,vile,voile,have,give,live,very,visit,voice,volume,vowel,value,valley,various,vary,verb,version,video,view,village
+θ|thin,thick,think,thank,thatch,thing,three,through,thousand,throat,throne,thrust,threat,thread,threw,thrive,throb,throng,throttle,throughout,thunder
+ð|then,than,that,this,these,those,they,them,their,there,other,mother,father,brother,another,rather,weather,whether,leather,feather,gather,together,neither,either,breathe,clothe,soothe,teethe,wreathe,lathe
+s|sat,set,sit,sot,sut,sake,soak,sick,sock,suck,see,say,so,safe,said,sail,salt,same,sand,save,saw,scale,school,science,score,sea,search,season,seat
+z|zap,zip,zep,zop,zup,zone,zoo,zeal,is,was,has,zero,size,prize,realize,organize,recognize,apologize,analyze,paralyze,freeze,breeze,sneeze,squeeze,amaze,blaze,craze,daze,faze,gaze
+ʃ|ship,shop,sheep,shape,shoot,shout,shade,shame,share,shark,show,she,should,shoe,short,shoulder,shut,sugar,sure,ocean,special,official,artificial,financial,commercial,initial,potential,essential
+ʒ|measure,pleasure,treasure,leisure,closure,exposure,composure,disclosure,enclosure,television,vision,decision,division,occasion,invasion,confusion,conclusion,illusion,precision,provision,revision
+h|hat,hit,hot,hut,heat,hoot,hate,he,his,her,hair,half,hand,happen,happy,hard,has,have,head,hear,heard,heart,heavy,held,help,here,high,hill
+m|mat,met,mit,mot,mut,make,mike,moke,muck,mock,me,my,more,machine,made,magnet,main,major,man,many,map,mark,market,mass,master,match,material,matter,may
+n|nat,net,nit,not,nut,nake,nike,noke,nuck,nock,no,now,new,need,name,nice,nine,none,near,next,night,note,number,nation,nature,never
+ŋ|sing,sang,sung,ring,rang,rung,king,hang,long,strong,thing,among,bring,spring,string,wing,swing,clinging,flinging,slinging,stinging,swinging,clang,flung,lung,young,tongue,wrung,stung,swung,clung
+l|let,lit,lot,lut,late,loot,light,loose,like,all,will,love,life,long,line,list,last,left,look,land,learn,leave,less,lost,lead,lady,lake,large,listen,little,live,local
+r|rat,ret,rit,rot,rut,rate,root,right,route,red,read,run,rain,ring,rich,rock,room,rose,round,row,rule,rush,rust,race,reach,real,reason,receive,record,region,remember,repeat,reply,represent,require,rest,result
+j|yes,yet,yam,yak,yarn,yard,you,your,year,yellow,yesterday,yield,york,young,youth,yacht,yawn,yell
+w|wet,wit,wot,wut,wake,woe,wire,wool,we,was,what,wait,walk,wall,want,war,warm,wash,watch,water,wave,way,wear,weather,week,weight,well,went,were
+tʃ|chat,chit,chot,chut,chase,chose,choose,child,change,watch,chair,chance,charge,chart,check,chick,chief,children,chord,church,charm,cheap,cheat,cheer,cheese,chest,chicken
+dʒ|judge,jug,jig,jog,jam,joke,juke,jump,age,page,large,edge,badge,bridge,fridge,hedge,ledge,pledge,ridge,image,message,language,manage,damage,encourage,arrange,change,strange,range
